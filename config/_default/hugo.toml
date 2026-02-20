@@ -1,8 +1,8 @@
 baseURL = "https://example.com"
-languageCode = "en"
-title = "Monochrome"
+languageCode = "zh-cn"
+title = "我的博客"
 theme = "hugo-theme-monochrome"
-defaultContentLanguage = "en"
+defaultContentLanguage = "zh-cn"
 enableEmoji = true
 enableGitInfo = true
 

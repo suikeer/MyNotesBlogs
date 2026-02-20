@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>List Layout on Monochrome</title>
+    <title>List Layout on 我的博客</title>
     <link>http://localhost:1313/layouts/list/</link>
-    <description>Recent content in List Layout on Monochrome</description>
+    <description>Recent content in List Layout on 我的博客</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>en</language><managingEditor>Your Name</managingEditor><webMaster>Your Name</webMaster><atom:link href="http://localhost:1313/layouts/list/index.xml" rel="self" type="application/rss+xml" />
+    <language>zh-cn</language><managingEditor>作者</managingEditor><webMaster>作者</webMaster>
+    <lastBuildDate>Sat, 06 Feb 2021 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/layouts/list/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>List Layout Document</title>
       <link>http://localhost:1313/layouts/list/docs/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/list/docs/</guid>
       <description>&lt;p&gt;List layout is the built-in section layout. Monochrome add options to adjust its behavior.&lt;/p&gt;
 &lt;!-- end-chunk --&gt;

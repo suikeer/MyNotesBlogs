@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Shortcodes on Monochrome</title>
+    <title>Shortcodes on 我的博客</title>
     <link>http://localhost:1313/shortcodes/</link>
-    <description>Recent content in Shortcodes on Monochrome</description>
+    <description>Recent content in Shortcodes on 我的博客</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>en</language><managingEditor>Your Name</managingEditor><webMaster>Your Name</webMaster><atom:link href="http://localhost:1313/shortcodes/index.xml" rel="self" type="application/rss+xml" />
+    <language>zh-cn</language><managingEditor>作者</managingEditor><webMaster>作者</webMaster><atom:link href="http://localhost:1313/shortcodes/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Bookcase</title>
       <link>http://localhost:1313/shortcodes/bookcase/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/bookcase/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;bookcase&#34; --&gt;
@@ -52,7 +52,7 @@
     <item>
       <title>Breadcrumbs</title>
       <link>http://localhost:1313/shortcodes/breadcrumbs/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/breadcrumbs/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;breadcrumbs&#34; --&gt;
@@ -117,7 +117,7 @@
     <item>
       <title>CodePen</title>
       <link>http://localhost:1313/shortcodes/codepen/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/codepen/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;codepen&#34; --&gt;
@@ -160,7 +160,7 @@
     <item>
       <title>Color Block</title>
       <link>http://localhost:1313/shortcodes/color-block/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/color-block/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;color-block&#34; --&gt;
@@ -205,7 +205,7 @@
     <item>
       <title>Embed github</title>
       <link>http://localhost:1313/shortcodes/emgithub/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/emgithub/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;embed-github&#34; --&gt;
@@ -248,7 +248,7 @@
     <item>
       <title>Icon</title>
       <link>http://localhost:1313/shortcodes/icon/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/icon/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;icon&#34; --&gt;
@@ -291,7 +291,7 @@
     <item>
       <title>Icon Group</title>
       <link>http://localhost:1313/shortcodes/icon-group/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/icon-group/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;icon-group&#34; --&gt;
@@ -336,7 +336,7 @@
     <item>
       <title>JSFiddle</title>
       <link>http://localhost:1313/shortcodes/jsfiddle/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/jsfiddle/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;jsfiddle&#34; --&gt;
@@ -379,7 +379,7 @@
     <item>
       <title>Recent Posts</title>
       <link>http://localhost:1313/shortcodes/recent-posts/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/recent-posts/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;recent-posts&#34; --&gt;
@@ -422,7 +422,7 @@
     <item>
       <title>Terms Cloud</title>
       <link>http://localhost:1313/shortcodes/terms-cloud/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/terms-cloud/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;terms-cloud&#34; --&gt;

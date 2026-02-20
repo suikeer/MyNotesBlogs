@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Configuration on Monochrome</title>
+    <title>Configuration on 我的博客</title>
     <link>http://localhost:1313/configuration/</link>
-    <description>Recent content in Configuration on Monochrome</description>
+    <description>Recent content in Configuration on 我的博客</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>en</language><managingEditor>Your Name</managingEditor><webMaster>Your Name</webMaster><atom:link href="http://localhost:1313/configuration/index.xml" rel="self" type="application/rss+xml" />
+    <language>zh-cn</language><managingEditor>作者</managingEditor><webMaster>作者</webMaster><atom:link href="http://localhost:1313/configuration/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Site Settings</title>
       <link>http://localhost:1313/configuration/site/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/configuration/site/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;site-configuration&#34; --&gt;
@@ -50,7 +50,7 @@
     <item>
       <title>Theme Settings</title>
       <link>http://localhost:1313/configuration/theme/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/configuration/theme/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;theme-configuration&#34; --&gt;
@@ -91,7 +91,7 @@
     <item>
       <title>Page Settings</title>
       <link>http://localhost:1313/configuration/page/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/configuration/page/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;page-settings&#34; --&gt;

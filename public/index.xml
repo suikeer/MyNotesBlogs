@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Monochrome</title>
+    <title>我的博客</title>
     <link>http://localhost:1313/</link>
-    <description>Recent content on Monochrome</description>
+    <description>Recent content on 我的博客</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>en</language><managingEditor>Your Name</managingEditor><webMaster>Your Name</webMaster><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <language>zh-cn</language><managingEditor>作者</managingEditor><webMaster>作者</webMaster>
+    <lastBuildDate>Tue, 29 Mar 2022 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Site Settings</title>
       <link>http://localhost:1313/configuration/site/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/configuration/site/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;site-configuration&#34; --&gt;
@@ -50,7 +51,7 @@
     <item>
       <title>Theme Settings</title>
       <link>http://localhost:1313/configuration/theme/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/configuration/theme/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;theme-configuration&#34; --&gt;
@@ -91,7 +92,7 @@
     <item>
       <title>Page Settings</title>
       <link>http://localhost:1313/configuration/page/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/configuration/page/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;page-settings&#34; --&gt;
@@ -132,7 +133,7 @@
     <item>
       <title>Bookcase Layout Document</title>
       <link>http://localhost:1313/layouts/bookcase/docs/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/bookcase/docs/</guid>
       <description>&lt;p&gt;Bookcase layout is useful for creating another viewpoint of list contents.&lt;/p&gt;
 &lt;blockquote&gt;
@@ -183,7 +184,7 @@ type: &#39;bookcase&#39;
     <item>
       <title>Gallery Layout Document</title>
       <link>http://localhost:1313/layouts/gallery/docs/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/gallery/docs/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;gallery-layout-document&#34; --&gt;
@@ -232,7 +233,7 @@ type: &#39;gallery&#39;
     <item>
       <title>Blank Layout Document</title>
       <link>http://localhost:1313/layouts/blank/docs/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/blank/docs/</guid>
       <description>&lt;p&gt;Blank layout render only the content of &lt;code&gt;_index.md&lt;/code&gt;, it&amp;rsquo;s useful for fully customizing your list layout.&lt;/p&gt;
 &lt;blockquote&gt;
@@ -265,7 +266,7 @@ type: &#39;blank&#39;
     <item>
       <title>List Layout Document</title>
       <link>http://localhost:1313/layouts/list/docs/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/list/docs/</guid>
       <description>&lt;p&gt;List layout is the built-in section layout. Monochrome add options to adjust its behavior.&lt;/p&gt;
 &lt;!-- end-chunk --&gt;
@@ -306,7 +307,7 @@ type: &#39;blank&#39;
     <item>
       <title>Postcard Layout Document</title>
       <link>http://localhost:1313/layouts/postcard/docs/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/postcard/docs/</guid>
       <description>&lt;p&gt;Postcard layout show summary of regular posts, it&amp;rsquo;s useful for creating home page.&lt;/p&gt;
 &lt;blockquote&gt;
@@ -340,7 +341,7 @@ type: &#39;postcard&#39;
     <item>
       <title>Balloon Layout Document</title>
       <link>http://localhost:1313/layouts/balloon/docs/</link>
-      <pubDate>Tue, 29 Mar 2022 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Tue, 29 Mar 2022 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/balloon/docs/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;balloon-layout-document&#34; --&gt;
@@ -389,7 +390,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post1</title>
       <link>http://localhost:1313/layouts/blank/demo/post1/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/blank/demo/post1/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -397,7 +398,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post1</title>
       <link>http://localhost:1313/layouts/bookcase/demo/list/post1/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/bookcase/demo/list/post1/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -405,7 +406,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post1</title>
       <link>http://localhost:1313/layouts/list/demo/post1/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/list/demo/post1/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -413,7 +414,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post1</title>
       <link>http://localhost:1313/layouts/postcard/demo/post1/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/postcard/demo/post1/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -421,7 +422,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post2</title>
       <link>http://localhost:1313/layouts/blank/demo/post2/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/blank/demo/post2/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -429,7 +430,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post2</title>
       <link>http://localhost:1313/layouts/bookcase/demo/list/post2/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/bookcase/demo/list/post2/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -437,7 +438,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post2</title>
       <link>http://localhost:1313/layouts/list/demo/post2/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/list/demo/post2/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -445,7 +446,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post2</title>
       <link>http://localhost:1313/layouts/postcard/demo/post2/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/postcard/demo/post2/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -453,7 +454,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post3</title>
       <link>http://localhost:1313/layouts/blank/demo/post3/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/blank/demo/post3/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -461,7 +462,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post3</title>
       <link>http://localhost:1313/layouts/bookcase/demo/list/post3/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/bookcase/demo/list/post3/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -469,7 +470,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post3</title>
       <link>http://localhost:1313/layouts/list/demo/post3/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/list/demo/post3/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -477,7 +478,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post3</title>
       <link>http://localhost:1313/layouts/postcard/demo/post3/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/postcard/demo/post3/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -485,7 +486,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post4</title>
       <link>http://localhost:1313/layouts/list/demo/post4/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/list/demo/post4/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -493,7 +494,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post4</title>
       <link>http://localhost:1313/layouts/postcard/demo/post4/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/postcard/demo/post4/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -501,7 +502,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post5</title>
       <link>http://localhost:1313/layouts/list/demo/post5/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/list/demo/post5/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -509,7 +510,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post5</title>
       <link>http://localhost:1313/layouts/postcard/demo/post5/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/postcard/demo/post5/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -517,7 +518,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post6</title>
       <link>http://localhost:1313/layouts/list/demo/post6/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/list/demo/post6/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -525,7 +526,7 @@ type: &#39;balloon&#39;
     <item>
       <title>post6</title>
       <link>http://localhost:1313/layouts/postcard/demo/post6/</link>
-      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 06 Feb 2021 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/postcard/demo/post6/</guid>
       <description>&lt;p&gt;Hello world!&lt;/p&gt;</description>
     </item>
@@ -533,7 +534,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Markdown Syntax Guide</title>
       <link>http://localhost:1313/posts/markdown-syntax/</link>
-      <pubDate>Mon, 11 Mar 2019 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 11 Mar 2019 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/posts/markdown-syntax/</guid>
       <description>&lt;p&gt;This article offers a sample of basic Markdown syntax that can be used in Hugo content files, also it shows whether basic HTML elements are decorated with CSS in a Hugo theme.&lt;/p&gt;</description>
     </item>
@@ -541,7 +542,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Rich Content</title>
       <link>http://localhost:1313/posts/rich-content/</link>
-      <pubDate>Sun, 10 Mar 2019 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sun, 10 Mar 2019 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/posts/rich-content/</guid>
       <description>&lt;p&gt;Hugo ships with several &lt;a href=&#34;https://gohugo.io/content-management/shortcodes/#use-hugos-built-in-shortcodes&#34;&gt;Built-in Shortcodes&lt;/a&gt; for rich content, along with a &lt;a href=&#34;https://gohugo.io/about/hugo-and-gdpr/&#34;&gt;Privacy Config&lt;/a&gt; and a set of Simple Shortcodes that enable static and no-JS versions of various social media embeds.&lt;/p&gt;</description>
     </item>
@@ -549,7 +550,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Placeholder Text</title>
       <link>http://localhost:1313/posts/placeholder-text/</link>
-      <pubDate>Sat, 09 Mar 2019 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Sat, 09 Mar 2019 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/posts/placeholder-text/</guid>
       <description>&lt;p&gt;Lorem est tota propiore conpellat pectoribus de pectora summo.&lt;/p&gt;</description>
     </item>
@@ -557,7 +558,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Math Typesetting</title>
       <link>http://localhost:1313/posts/math-typesetting/</link>
-      <pubDate>Fri, 08 Mar 2019 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Fri, 08 Mar 2019 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/posts/math-typesetting/</guid>
       <description>&lt;p&gt;Mathematical notation in a Hugo project can be enabled by using third party JavaScript libraries.&lt;/p&gt;</description>
     </item>
@@ -565,7 +566,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Emoji Support</title>
       <link>http://localhost:1313/posts/emoji-support/</link>
-      <pubDate>Tue, 05 Mar 2019 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Tue, 05 Mar 2019 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/posts/emoji-support/</guid>
       <description>&lt;p&gt;Emoji can be enabled in a Hugo project in a number of ways.&lt;/p&gt;</description>
     </item>
@@ -573,7 +574,7 @@ type: &#39;balloon&#39;
     <item>
       <title>balloon layout single demo</title>
       <link>http://localhost:1313/layouts/balloon/demo/single/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/balloon/demo/single/</guid>
       <description>&lt;p&gt;Balloon layout can also be used in regular page.&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;http://localhost:1313/hugo-theme-monochrome/layouts/balloon/demo&#34;&gt;Go to list demo&lt;/a&gt;&lt;/p&gt;</description>
@@ -582,7 +583,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Bookcase</title>
       <link>http://localhost:1313/shortcodes/bookcase/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/bookcase/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;bookcase&#34; --&gt;
@@ -625,7 +626,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Breadcrumbs</title>
       <link>http://localhost:1313/shortcodes/breadcrumbs/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/breadcrumbs/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;breadcrumbs&#34; --&gt;
@@ -690,7 +691,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Changelog</title>
       <link>http://localhost:1313/changelog/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/changelog/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;changelog&#34; --&gt;
@@ -1600,7 +1601,7 @@ type: &#39;balloon&#39;
     <item>
       <title>CodePen</title>
       <link>http://localhost:1313/shortcodes/codepen/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/codepen/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;codepen&#34; --&gt;
@@ -1643,7 +1644,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Color Block</title>
       <link>http://localhost:1313/shortcodes/color-block/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/color-block/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;color-block&#34; --&gt;
@@ -1688,7 +1689,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Embed github</title>
       <link>http://localhost:1313/shortcodes/emgithub/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/emgithub/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;embed-github&#34; --&gt;
@@ -1731,7 +1732,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Icon</title>
       <link>http://localhost:1313/shortcodes/icon/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/icon/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;icon&#34; --&gt;
@@ -1774,7 +1775,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Icon Group</title>
       <link>http://localhost:1313/shortcodes/icon-group/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/icon-group/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;icon-group&#34; --&gt;
@@ -1819,7 +1820,7 @@ type: &#39;balloon&#39;
     <item>
       <title>JSFiddle</title>
       <link>http://localhost:1313/shortcodes/jsfiddle/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/jsfiddle/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;jsfiddle&#34; --&gt;
@@ -1862,7 +1863,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Recent Posts</title>
       <link>http://localhost:1313/shortcodes/recent-posts/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/recent-posts/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;recent-posts&#34; --&gt;
@@ -1905,7 +1906,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Regular Page</title>
       <link>http://localhost:1313/layouts/bookcase/demo/regular-page/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/layouts/bookcase/demo/regular-page/</guid>
       <description>&lt;p&gt;This is a regular page in bookcase.&lt;/p&gt;</description>
     </item>
@@ -1913,7 +1914,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Setup</title>
       <link>http://localhost:1313/setup/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/setup/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;setup&#34; --&gt;
@@ -1970,7 +1971,7 @@ type: &#39;balloon&#39;
     <item>
       <title>Terms Cloud</title>
       <link>http://localhost:1313/shortcodes/terms-cloud/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Your Name</author>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/shortcodes/terms-cloud/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;terms-cloud&#34; --&gt;

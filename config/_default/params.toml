@@ -1,7 +1,7 @@
-navbar_title = 'Monochrome'
+navbar_title = '我的博客'
 hide_navbar_on_scroll = true
-footer = "Copyright © 2021-2025 by kaiiiz"
-author = "Your Name"
+footer = "Copyright © 2025"
+author = "作者"
 color_scheme = "light"
 
 enable_zooming_js = true

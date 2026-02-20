@@ -1,0 +1,150 @@
+[[navbar]]
+  identifier = "setup"
+  name = "安装指南"
+  url = "/setup/"
+  weight = 1
+[[navbar]]
+  identifier = "changelog"
+  name = "更新日志"
+  url = "/changelog/"
+  weight = 2
+[[navbar]]
+  identifier = "configuration"
+  name = "配置说明"
+  url = "/configuration/"
+  weight = 3
+  [[navbar]]
+    identifier = "site_settings"
+    name = "网站设置"
+    url = "/configuration/site"
+    parent = "configuration"
+    weight = 1
+  [[navbar]]
+    identifier = "theme_settings"
+    name = "主题设置"
+    url = "/configuration/theme"
+    parent = "configuration"
+    weight = 2
+  [[navbar]]
+    identifier = "page_settings"
+    name = "页面设置"
+    url = "/configuration/page"
+    parent = "configuration"
+    weight = 3
+[[navbar]]
+  identifier = "layouts"
+  name = "布局"
+  url = "/layouts/"
+  weight = 4
+  [[navbar]]
+    identifier = "balloon"
+    name = "气球布局"
+    url = "/layouts/balloon"
+    parent = "layouts"
+  [[navbar]]
+      identifier = "balloon_demo"
+      name = "演示"
+      url = "/layouts/balloon/demo"
+      parent = "balloon"
+      weight = 1
+    [[navbar]]
+      identifier = "balloon_docs"
+      name = "文档"
+      url = "/layouts/balloon/docs"
+      parent = "balloon"
+      weight = 2
+  [[navbar]]
+    identifier = "bookcase"
+    name = "书架布局"
+    url = "/layouts/bookcase"
+    parent = "layouts"
+  [[navbar]]
+      identifier = "bookcase_demo"
+      name = "演示"
+      url = "/layouts/bookcase/demo"
+      parent = "bookcase"
+      weight = 1
+    [[navbar]]
+      identifier = "bookcase_docs"
+      name = "文档"
+      url = "/layouts/bookcase/docs"
+      parent = "bookcase"
+      weight = 2
+  [[navbar]]
+    identifier = "gallery"
+    name = "画廊布局"
+    url = "/layouts/gallery"
+    parent = "layouts"
+  [[navbar]]
+      identifier = "gallery_demo"
+      name = "演示"
+      url = "/layouts/gallery/demo"
+      parent = "gallery"
+      weight = 1
+    [[navbar]]
+      identifier = "gallery_docs"
+      name = "文档"
+      url = "/layouts/gallery/docs"
+      parent = "gallery"
+      weight = 2
+  [[navbar]]
+    identifier = "list"
+    name = "列表布局"
+    url = "/layouts/list"
+    parent = "layouts"
+  [[navbar]]
+      identifier = "list_demo"
+      name = "演示"
+      url = "/layouts/list/demo"
+      parent = "list"
+      weight = 1
+    [[navbar]]
+      identifier = "list_docs"
+      name = "文档"
+      url = "/layouts/list/docs"
+      parent = "list"
+      weight = 2
+  [[navbar]]
+    identifier = "postcard"
+    name = "卡片布局"
+    url = "/layouts/postcard"
+    parent = "layouts"
+  [[navbar]]
+      identifier = "postcard_demo"
+      name = "演示"
+      url = "/layouts/postcard/demo"
+      parent = "postcard"
+      weight = 1
+    [[navbar]]
+      identifier = "postcard_docs"
+      name = "文档"
+      url = "/layouts/postcard/docs"
+      parent = "postcard"
+      weight = 2
+  [[navbar]]
+    identifier = "blank"
+    name = "空白布局"
+    url = "/layouts/blank"
+    parent = "layouts"
+  [[navbar]]
+      identifier = "blank_demo"
+      name = "演示"
+      url = "/layouts/blank/demo"
+      parent = "blank"
+      weight = 1
+    [[navbar]]
+      identifier = "blank_docs"
+      name = "文档"
+      url = "/layouts/blank/docs"
+      parent = "blank"
+      weight = 2
+[[navbar]]
+  identifier = "shortcodes"
+  name = "Shortcodes"
+  url = "/shortcodes/"
+  weight = 5
+[[navbar]]
+  identifier = "posts"
+  name = "文章"
+  url = "/posts/"
+  weight = 6
