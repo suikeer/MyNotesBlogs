@@ -5,12 +5,12 @@
     <link>http://localhost:1313/tags/</link>
     <description>Recent content in Tags on 我的博客</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>zh-cn</language><managingEditor>作者</managingEditor><webMaster>作者</webMaster>
-    <lastBuildDate>Thu, 20 Feb 2025 20:20:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <language>zh-cn</language><managingEditor>虽可儿</managingEditor><webMaster>虽可儿</webMaster>
+    <lastBuildDate>Fri, 20 Feb 2026 20:20:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Vim</title>
       <link>http://localhost:1313/tags/vim/</link>
-      <pubDate>Thu, 20 Feb 2025 20:20:00 +0800</pubDate><author>作者</author>
+      <pubDate>Fri, 20 Feb 2026 20:20:00 +0800</pubDate><author>虽可儿</author>
       <guid>http://localhost:1313/tags/vim/</guid>
       <description></description>
     </item>
@@ -18,7 +18,7 @@
     <item>
       <title>编辑</title>
       <link>http://localhost:1313/tags/%E7%BC%96%E8%BE%91/</link>
-      <pubDate>Thu, 20 Feb 2025 20:20:00 +0800</pubDate><author>作者</author>
+      <pubDate>Fri, 20 Feb 2026 20:20:00 +0800</pubDate><author>虽可儿</author>
       <guid>http://localhost:1313/tags/%E7%BC%96%E8%BE%91/</guid>
       <description></description>
     </item>
@@ -26,7 +26,7 @@
     <item>
       <title>移动</title>
       <link>http://localhost:1313/tags/%E7%A7%BB%E5%8A%A8/</link>
-      <pubDate>Thu, 20 Feb 2025 20:20:00 +0800</pubDate><author>作者</author>
+      <pubDate>Fri, 20 Feb 2026 20:20:00 +0800</pubDate><author>虽可儿</author>
       <guid>http://localhost:1313/tags/%E7%A7%BB%E5%8A%A8/</guid>
       <description></description>
     </item>
@@ -34,7 +34,7 @@
     <item>
       <title>文本对象</title>
       <link>http://localhost:1313/tags/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1/</link>
-      <pubDate>Thu, 20 Feb 2025 20:15:00 +0800</pubDate><author>作者</author>
+      <pubDate>Fri, 20 Feb 2026 20:15:00 +0800</pubDate><author>虽可儿</author>
       <guid>http://localhost:1313/tags/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1/</guid>
       <description></description>
     </item>
@@ -42,7 +42,7 @@
     <item>
       <title>高级</title>
       <link>http://localhost:1313/tags/%E9%AB%98%E7%BA%A7/</link>
-      <pubDate>Thu, 20 Feb 2025 20:10:00 +0800</pubDate><author>作者</author>
+      <pubDate>Fri, 20 Feb 2026 20:10:00 +0800</pubDate><author>虽可儿</author>
       <guid>http://localhost:1313/tags/%E9%AB%98%E7%BA%A7/</guid>
       <description></description>
     </item>
@@ -50,7 +50,7 @@
     <item>
       <title>宏</title>
       <link>http://localhost:1313/tags/%E5%AE%8F/</link>
-      <pubDate>Thu, 20 Feb 2025 20:10:00 +0800</pubDate><author>作者</author>
+      <pubDate>Fri, 20 Feb 2026 20:10:00 +0800</pubDate><author>虽可儿</author>
       <guid>http://localhost:1313/tags/%E5%AE%8F/</guid>
       <description></description>
     </item>
@@ -58,7 +58,7 @@
     <item>
       <title>寄存器</title>
       <link>http://localhost:1313/tags/%E5%AF%84%E5%AD%98%E5%99%A8/</link>
-      <pubDate>Thu, 20 Feb 2025 20:10:00 +0800</pubDate><author>作者</author>
+      <pubDate>Fri, 20 Feb 2026 20:10:00 +0800</pubDate><author>虽可儿</author>
       <guid>http://localhost:1313/tags/%E5%AF%84%E5%AD%98%E5%99%A8/</guid>
       <description></description>
     </item>
@@ -66,7 +66,7 @@
     <item>
       <title>Ex命令</title>
       <link>http://localhost:1313/tags/ex%E5%91%BD%E4%BB%A4/</link>
-      <pubDate>Thu, 20 Feb 2025 20:05:00 +0800</pubDate><author>作者</author>
+      <pubDate>Fri, 20 Feb 2026 20:05:00 +0800</pubDate><author>虽可儿</author>
       <guid>http://localhost:1313/tags/ex%E5%91%BD%E4%BB%A4/</guid>
       <description></description>
     </item>
@@ -74,7 +74,7 @@
     <item>
       <title>命令模式</title>
       <link>http://localhost:1313/tags/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F/</link>
-      <pubDate>Thu, 20 Feb 2025 20:05:00 +0800</pubDate><author>作者</author>
+      <pubDate>Fri, 20 Feb 2026 20:05:00 +0800</pubDate><author>虽可儿</author>
       <guid>http://localhost:1313/tags/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F/</guid>
       <description></description>
     </item>
@@ -82,7 +82,7 @@
     <item>
       <title>基础</title>
       <link>http://localhost:1313/tags/%E5%9F%BA%E7%A1%80/</link>
-      <pubDate>Thu, 20 Feb 2025 20:00:00 +0800</pubDate><author>作者</author>
+      <pubDate>Fri, 20 Feb 2026 20:00:00 +0800</pubDate><author>虽可儿</author>
       <guid>http://localhost:1313/tags/%E5%9F%BA%E7%A1%80/</guid>
       <description></description>
     </item>
@@ -90,16 +90,8 @@
     <item>
       <title>模式</title>
       <link>http://localhost:1313/tags/%E6%A8%A1%E5%BC%8F/</link>
-      <pubDate>Thu, 20 Feb 2025 20:00:00 +0800</pubDate><author>作者</author>
+      <pubDate>Fri, 20 Feb 2026 20:00:00 +0800</pubDate><author>虽可儿</author>
       <guid>http://localhost:1313/tags/%E6%A8%A1%E5%BC%8F/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Index</title>
-      <link>http://localhost:1313/tags/index/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
-      <guid>http://localhost:1313/tags/index/</guid>
       <description></description>
     </item>
     

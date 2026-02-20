@@ -1,6 +1,6 @@
 ---
 title: "初识 Vim - 四大模式"
-date: 2025-02-20T20:00:00+08:00
+date: 2026-02-20T20:00:00+08:00
 draft: false
 description: "了解 Vim 的四种基本模式：Normal、Insert、Command 和 Visual 模式"
 tags: ["vim", "基础", "模式"]

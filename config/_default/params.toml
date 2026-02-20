@@ -1,7 +1,7 @@
-navbar_title = '我的博客'
+navbar_title = "Suikeer's blogs"
 hide_navbar_on_scroll = true
-footer = "Copyright © 2025"
-author = "作者"
+footer = "Suikeer © 2026"
+author = "虽可儿"
 color_scheme = "light"
 
 enable_zooming_js = true
@@ -21,7 +21,7 @@ toc_position = "right" # "top" | "right"
 
 # Navbar
 navbar_show_all_languages = true
-navbar_width = "wide" # "normal" | "wide" | "extra-wide"
+navbar_width = "normal" # "normal" | "wide" | "extra-wide"
 
 [list_layout]
 enable_group_by_year = true
