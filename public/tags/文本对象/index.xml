@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>文本对象 on 我的博客</title>
-    <link>http://localhost:1313/tags/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1/</link>
+    <link>https://example.com/tags/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1/</link>
     <description>Recent content in 文本对象 on 我的博客</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language><managingEditor>作者</managingEditor><webMaster>作者</webMaster>
-    <lastBuildDate>Thu, 20 Feb 2025 20:15:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 20 Feb 2025 20:15:00 +0800</lastBuildDate><atom:link href="https://example.com/tags/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>文本对象操作 - Vim 精准编辑</title>
-      <link>http://localhost:1313/class/vim/vim/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1%E6%93%8D%E4%BD%9C/</link>
+      <link>https://example.com/class/vim/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1%E6%93%8D%E4%BD%9C/</link>
       <pubDate>Thu, 20 Feb 2025 20:15:00 +0800</pubDate><author>作者</author>
-      <guid>http://localhost:1313/class/vim/vim/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1%E6%93%8D%E4%BD%9C/</guid>
+      <guid>https://example.com/class/vim/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1%E6%93%8D%E4%BD%9C/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;文本对象&#34; --&gt;
 
