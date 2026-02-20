@@ -21,13 +21,13 @@
     <lastmod>2026-02-20T20:20:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-tw"
-                href="http://localhost:1313/zh-tw/categories/"
+                hreflang="en"
+                href="http://localhost:1313/en/categories/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/en/categories/"
+                hreflang="zh-tw"
+                href="http://localhost:1313/zh-tw/categories/"
                 />
     <xhtml:link
                 rel="alternate"
@@ -61,9 +61,6 @@
   </url><url>
     <loc>http://localhost:1313/tags/%E7%BC%96%E8%BE%91/</loc>
     <lastmod>2026-02-20T20:20:00+08:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/class/</loc>
-    <lastmod>2026-02-20T20:33:45+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B/</loc>
     <lastmod>2026-02-20T20:20:00+08:00</lastmod>
@@ -102,13 +99,13 @@
     <lastmod>2026-02-20T20:33:45+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/en/"
+                hreflang="zh-tw"
+                href="http://localhost:1313/zh-tw/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-tw"
-                href="http://localhost:1313/zh-tw/"
+                hreflang="en"
+                href="http://localhost:1313/en/"
                 />
     <xhtml:link
                 rel="alternate"
@@ -135,6 +132,9 @@
   </url><url>
     <loc>http://localhost:1313/class/vim/</loc>
     <lastmod>2026-02-20T20:33:45+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/class/</loc>
+    <lastmod>2026-02-20T20:56:04+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/</loc>
     <lastmod>2026-02-20T20:36:42+08:00</lastmod>

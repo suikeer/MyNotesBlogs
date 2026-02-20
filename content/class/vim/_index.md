@@ -1,6 +1,8 @@
 +++
 title = "Vim 笔记"
 description = "Vim 编辑器的使用技巧、配置和教程"
+bookcase_cover_src = "cover/vim.jpg"
+bookcase_cover_src_dark = "cover/vim_dark.jpg"
 +++
 
 # Vim 笔记
