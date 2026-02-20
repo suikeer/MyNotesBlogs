@@ -24,14 +24,6 @@
     </item>
     
     <item>
-      <title>Index</title>
-      <link>http://localhost:1313/tags/index/</link>
-      <pubDate>Mon, 11 Mar 2019 00:00:00 +0000</pubDate><author>作者</author>
-      <guid>http://localhost:1313/tags/index/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>Markdown</title>
       <link>http://localhost:1313/tags/markdown/</link>
       <pubDate>Mon, 11 Mar 2019 00:00:00 +0000</pubDate><author>作者</author>
@@ -68,6 +60,14 @@
       <link>http://localhost:1313/tags/emoji/</link>
       <pubDate>Tue, 05 Mar 2019 00:00:00 +0000</pubDate><author>作者</author>
       <guid>http://localhost:1313/tags/emoji/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Index</title>
+      <link>http://localhost:1313/tags/index/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>作者</author>
+      <guid>http://localhost:1313/tags/index/</guid>
       <description></description>
     </item>
     

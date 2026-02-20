@@ -5,8 +5,7 @@
     <link>http://localhost:1313/posts/</link>
     <description>Recent content in Posts on 我的博客</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>zh-cn</language><managingEditor>作者</managingEditor><webMaster>作者</webMaster>
-    <lastBuildDate>Mon, 11 Mar 2019 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <language>zh-cn</language><managingEditor>作者</managingEditor><webMaster>作者</webMaster><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Markdown Syntax Guide</title>
       <link>http://localhost:1313/posts/markdown-syntax/</link>

@@ -9,12 +9,8 @@ zooming_js: false
 keywords:
 - hugo
 - hugo theme
-- hugo theme monochrome
-- clean
-- responsive
-- programmer-friendly
 ---
 
 {{< icon vendor="feather" name="github" link="https://github.com/kaiiiz/hugo-theme-monochrome" >}}
 
-This is the demo of hugo-theme-monochrome.
+这是虽可儿的博客

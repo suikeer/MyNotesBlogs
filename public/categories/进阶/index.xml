@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>进阶 on 我的博客</title>
+    <link>http://localhost:1313/categories/%E8%BF%9B%E9%98%B6/</link>
+    <description>Recent content in 进阶 on 我的博客</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language><managingEditor>作者</managingEditor><webMaster>作者</webMaster>
+    <lastBuildDate>Thu, 20 Feb 2025 20:05:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/categories/%E8%BF%9B%E9%98%B6/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Vim 命令模式 - Ex 命令详解</title>
+      <link>http://localhost:1313/class/vim/vim/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F/</link>
+      <pubDate>Thu, 20 Feb 2025 20:05:00 +0800</pubDate><author>作者</author>
+      <guid>http://localhost:1313/class/vim/vim/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F/</guid>
+      <description>&lt;!-- end-chunk --&gt;
+&lt;!-- begin-chunk data-anchor=&#34;ex-命令格式&#34; --&gt;
+
+&lt;h2 class=&#34;header-anchor-wrapper&#34;&gt;Ex 命令格式
+  &lt;a href=&#34;#ex-%e5%91%bd%e4%bb%a4%e6%a0%bc%e5%bc%8f&#34; class=&#34;header-anchor-link&#34;&gt;
+&lt;svg
+    xmlns=&#34;http://www.w3.org/2000/svg&#34;
+    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
+    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
+    stroke-linejoin=&#34;round&#34;&gt;
+    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
+&lt;/svg&gt;
+
+&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;p&gt;&lt;code&gt;:[range] {excommand} [args]&lt;/code&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;range&lt;/code&gt; : 作用的范围，不给的话默认是本行&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;excommand&lt;/code&gt; : 特殊的命令，适用于 Command 模式&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;args&lt;/code&gt; : 后续的参数，视命令而定&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;一些 Ex Command （[x] 为寄存器，是可选项）&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;:[range] delete [x]&lt;/code&gt; : 删除 &lt;code&gt;range&lt;/code&gt; 中的行（到寄存器 x 中），&lt;code&gt;delete&lt;/code&gt; 可简写为 &lt;code&gt;d&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;[range] yank [x]&lt;/code&gt; : 复制 &lt;code&gt;range&lt;/code&gt; 中的行（到寄存器 x 中），&lt;code&gt;yank&lt;/code&gt; 可简写为 &lt;code&gt;y&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;[range] print&lt;/code&gt; : 将 &lt;code&gt;range&lt;/code&gt; 中的行打印出来，&lt;code&gt;print&lt;/code&gt; 可简写为 &lt;code&gt;p&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;!-- end-chunk --&gt;
+&lt;!-- begin-chunk data-anchor=&#34;range-与-address&#34; --&gt;
+
+&lt;h2 class=&#34;header-anchor-wrapper&#34;&gt;range 与 address
+  &lt;a href=&#34;#range-%e4%b8%8e-address&#34; class=&#34;header-anchor-link&#34;&gt;
+&lt;svg
+    xmlns=&#34;http://www.w3.org/2000/svg&#34;
+    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
+    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
+    stroke-linejoin=&#34;round&#34;&gt;
+    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
+&lt;/svg&gt;
+
+&lt;/a&gt;
+&lt;/h2&gt;
+
+&lt;p&gt;&lt;code&gt;range&lt;/code&gt; 由一个或两个 &lt;code&gt;address&lt;/code&gt; 组成，即 &lt;code&gt;{address}&lt;/code&gt; 或 &lt;code&gt;{address}, {address}&lt;/code&gt;
+&lt;code&gt;address&lt;/code&gt; 可以是：&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>
