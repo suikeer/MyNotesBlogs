@@ -1,0 +1,159 @@
+{{/* 获取所有文章的发布日期 */}}
+{{ $pages := where .Site.RegularPages "Kind" "page" }}
+{{ $pages = where $pages "Params.draft" "!=" true }}
+
+{{/* 找到最早和最新的文章日期 */}}
+{{ $firstDate := now }}
+{{ $lastDate := now }}
+{{ range $pages }}
+    {{ if .PublishDate }}
+        {{ if lt .PublishDate $firstDate }}
+            {{ $firstDate = .PublishDate }}
+        {{ end }}
+        {{ if gt .PublishDate $lastDate }}
+            {{ $lastDate = .PublishDate }}
+        {{ end }}
+    {{ end }}
+{{ end }}
+
+{{/* 统计每个日期的文章数量 */}}
+{{ $dates := dict }}
+{{ range $pages }}
+    {{ $date := .PublishDate.Format "2006-01-02" }}
+    {{ $count := index $dates $date | default 0 }}
+    {{ $dates = merge $dates (dict $date (add $count 1)) }}
+{{ end }}
+
+<div class="contribution-calendar" style="margin-top: 2rem;">
+    <style>
+        .contribution-calendar {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            font-size: 12px;
+        }
+        .calendar-container {
+            display: flex;
+            gap: 4px;
+            overflow-x: auto;
+            padding: 10px 0;
+        }
+        .calendar-week {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .calendar-day {
+            width: 12px;
+            height: 12px;
+            border-radius: 2px;
+            background-color: #ebedf0;
+        }
+        .calendar-day.level-1 { background-color: #9be9a8; }
+        .calendar-day.level-2 { background-color: #40c463; }
+        .calendar-day.level-3 { background-color: #30a14e; }
+        .calendar-day.level-4 { background-color: #216e39; }
+        [data-theme="dark"] .calendar-day { background-color: #161b22; }
+        [data-theme="dark"] .calendar-day.level-1 { background-color: #0e4429; }
+        [data-theme="dark"] .calendar-day.level-2 { background-color: #006d32; }
+        [data-theme="dark"] .calendar-day.level-3 { background-color: #26a641; }
+        [data-theme="dark"] .calendar-day.level-4 { background-color: #39d353; }
+        .calendar-legend {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 10px;
+            font-size: 11px;
+            color: #666;
+        }
+        .calendar-legend-item {
+            width: 12px;
+            height: 12px;
+            border-radius: 2px;
+            background-color: #ebedf0;
+        }
+        [data-theme="dark"] .calendar-legend-item { background-color: #161b22; }
+        [data-theme="dark"] .calendar-legend-item.level-1 { background-color: #0e4429; }
+        [data-theme="dark"] .calendar-legend-item.level-2 { background-color: #006d32; }
+        [data-theme="dark"] .calendar-legend-item.level-3 { background-color: #26a641; }
+        [data-theme="dark"] .calendar-legend-item.level-4 { background-color: #39d353; }
+        .calendar-legend-item.level-1 { background-color: #9be9a8; }
+        .calendar-legend-item.level-2 { background-color: #40c463; }
+        .calendar-legend-item.level-3 { background-color: #30a14e; }
+        .calendar-legend-item.level-4 { background-color: #216e39; }
+    </style>
+
+    <div class="calendar-container" id="calendar">
+        {{/* 由 JS 填充 */}}
+    </div>
+
+    <div class="calendar-legend">
+        <span>少</span>
+        <div class="calendar-legend-item"></div>
+        <div class="calendar-legend-item level-1"></div>
+        <div class="calendar-legend-item level-2"></div>
+        <div class="calendar-legend-item level-3"></div>
+        <div class="calendar-legend-item level-4"></div>
+        <span>多</span>
+    </div>
+
+    <script>
+        (function() {
+            const dates = {
+                {{- range $key, $value := $dates }}
+                    "{{ $key }}": {{ $value }},
+                {{- end }}
+            };
+            const calendar = document.getElementById('calendar');
+            const weeks = [];
+
+            // 从当年 1 月 1 日开始到今天
+            const currentYear = new Date().getFullYear();
+            let startDate = new Date(currentYear, 0, 1); // 当年 1 月 1 日
+            startDate.setHours(0, 0, 0, 0);
+            // 找到该周的周日
+            startDate.setDate(startDate.getDate() - startDate.getDay());
+
+            const endDate = new Date();
+            endDate.setHours(0, 0, 0, 0);
+            // 扩展到该周的周六
+            endDate.setDate(endDate.getDate() + (6 - endDate.getDay()));
+
+            // 生成日历
+            let currentDate = new Date(startDate);
+            currentDate.setHours(0, 0, 0, 0);
+            const totalDays = Math.ceil((endDate - startDate) / (1000 * 60 * 60 * 24)) + 1;
+            const totalWeeks = Math.ceil(totalDays / 7);
+
+            for (let week = 0; week < totalWeeks; week++) {
+                const weekDiv = document.createElement('div');
+                weekDiv.className = 'calendar-week';
+
+                for (let day = 0; day < 7; day++) {
+                    // 使用本地时间格式化日期，避免时区问题
+                    const year = currentDate.getFullYear();
+                    const month = String(currentDate.getMonth() + 1).padStart(2, '0');
+                    const dateDay = String(currentDate.getDate()).padStart(2, '0');
+                    const dateStr = `${year}-${month}-${dateDay}`;
+
+                    const dayDiv = document.createElement('div');
+                    dayDiv.className = 'calendar-day';
+                    dayDiv.title = dateStr;
+
+                    const count = dates[dateStr] || 0;
+                    if (count > 0) {
+                        dayDiv.classList.add('level-' + Math.min(count, 4));
+                        dayDiv.title += ': ' + count + ' 篇文章';
+                        // 调试：在控制台输出有文章的日期
+                        console.log('Found articles:', dateStr, count);
+                    }
+
+                    weekDiv.appendChild(dayDiv);
+                    currentDate.setDate(currentDate.getDate() + 1);
+                }
+
+                weeks.push(weekDiv);
+            }
+
+            weeks.forEach(week => calendar.appendChild(week));
+        })();
+    </script>
+</div>
