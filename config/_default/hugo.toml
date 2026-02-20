@@ -5,6 +5,7 @@ theme = "hugo-theme-monochrome"
 defaultContentLanguage = "zh-cn"
 enableEmoji = true
 enableGitInfo = true
+publishDir = "../docs"
 
 [author]
 name = "Your Name"
