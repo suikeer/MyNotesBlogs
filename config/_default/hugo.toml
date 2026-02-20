@@ -6,6 +6,10 @@ defaultContentLanguage = "en"
 enableEmoji = true
 enableGitInfo = true
 
+[author]
+name = "Your Name"
+email = "your.email@example.com"
+
 [pagination]
 pagerSize = 5
 
