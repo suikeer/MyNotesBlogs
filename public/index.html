@@ -26,9 +26,9 @@
 
 <!DOCTYPE html>
 <html lang='zh-cn'><head>
-	<meta name="generator" content="Hugo 0.156.0">
+	<meta name="generator" content="Hugo 0.156.0"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <meta charset="utf-8">
-    <link rel="shortcut icon" href='https://example.com/favicon.ico' type="image/x-icon">
+    <link rel="shortcut icon" href='http://localhost:1313/favicon.ico' type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>我的博客</title>
 
@@ -45,7 +45,7 @@
     
 
     
-        <meta property="og:url" content="https://example.com/">
+        <meta property="og:url" content="http://localhost:1313/">
   <meta property="og:site_name" content="我的博客">
   <meta property="og:title" content="我的博客">
   <meta property="og:description" content="Demo site of hugo-theme-monochrome">
@@ -60,7 +60,7 @@
   <meta name="twitter:title" content="我的博客">
   <meta name="twitter:description" content="Demo site of hugo-theme-monochrome">
 
-    <link rel="stylesheet" href="/style.min.77e298e9a130a60f6e176e07bb09ff971b8b648e5087248d839699aa01eeb80a.css" integrity="sha256-d&#43;KY6aEwpg9uF24Huwn/lxuLZI5QhySNg5aZqgHuuAo=">
+    <link rel="stylesheet" href="/style.css" integrity="">
 
 
 
@@ -78,11 +78,11 @@
             document.documentElement.setAttribute("data-theme", "light");
         }
     </script>
-<script defer src="/js/theme-switch.7c57075675400a1a12bc3fcfc744dd74e1e417b8db11fdef378d7a7ef1cc9e3f.js" integrity="sha256-fFcHVnVAChoSvD/Px0TddOHkF7jbEf3vN416fvHMnj8="></script>
+<script defer src="/js/theme-switch.js" integrity=""></script>
 
 
 
-    <script defer src="/js/hide-navbar-on-scroll.b5f3414715b82a9bc2c9086fc860ad5d0a63f67251e4dd4fa61e9dfce91ebdb6.js" integrity="sha256-tfNBRxW4KpvCyQhvyGCtXQpj9nJR5N1Pph6d/OkevbY="></script>
+    <script defer src="/js/hide-navbar-on-scroll.js" integrity=""></script>
 
 
 
@@ -99,12 +99,12 @@
     
     
     
-    <script defer src="/js/search-zh-cn.67c01cf4c28a1e90fcb9a41490fee0adfd0aba3cf68d719eeef287fa4ae848d3.js" integrity="sha256-Z8Ac9MKKHpD8uaQUkP7grf0Kujz2jXGe7vKH&#43;kroSNM="></script>
+    <script defer src="/js/search-zh-cn.js" integrity=""></script>
 
 
 
 
-<link rel="stylesheet" href="https://example.com/user.css">
+<link rel="stylesheet" href="http://localhost:1313/user.css">
 
     
 </head>
@@ -321,7 +321,7 @@
         <div class="balloon-head-item-img-light">
             
     <div class="balloon-head-item-img">
-        <img alt="balloon_head" src='https://example.com/icons/vase.svg' >
+        <img alt="balloon_head" src='http://localhost:1313/icons/vase.svg' >
     </div>
 
 
@@ -329,7 +329,7 @@
         <div class="balloon-head-item-img-dark">
             
     <div class="balloon-head-item-img">
-        <img alt="balloon_head" src='https://example.com/icons/vase_dark.svg' >
+        <img alt="balloon_head" src='http://localhost:1313/icons/vase_dark.svg' >
     </div>
 
 
@@ -347,7 +347,7 @@
         <div class="balloon-head-item-img-light">
             
     <div class="balloon-head-item-img">
-        <img alt="balloon_head" src='https://example.com/icons/vase.svg' >
+        <img alt="balloon_head" src='http://localhost:1313/icons/vase.svg' >
     </div>
 
 
@@ -355,7 +355,7 @@
         <div class="balloon-head-item-img-dark">
             
     <div class="balloon-head-item-img">
-        <img alt="balloon_head" src='https://example.com/icons/vase_dark.svg' >
+        <img alt="balloon_head" src='http://localhost:1313/icons/vase_dark.svg' >
     </div>
 
 
@@ -425,7 +425,7 @@
 </div>
 
     </div>
-    <h5 class="balloon-title-item-content">博客统计</h5>
+    <h5 class="balloon-title-item-content">统计</h5>
 </div>
                 <div class="balloon-card-item">
     <div class="balloon-card-item-line">
@@ -471,7 +471,7 @@
             
             
         
-        <section id="hahahugoshortcode7s0hbhb-年发布记录">
+        <section id="hahahugoshortcode42s0hbhb-年发布记录">
 
 
 <h2>2026
@@ -611,7 +611,8 @@
     <script>
         (function() {
             const dates = {
-                    "2026-02-20":  5 ,
+                    "2026-02-19":  2 ,
+                    "2026-02-20":  3 ,
             };
             const calendar = document.getElementById('calendar');
             const weeks = [];
@@ -686,7 +687,7 @@
 </div>
 
     </div>
-    <h5 class="balloon-title-item-content">介绍</h5>
+    <h5 class="balloon-title-item-content">关于</h5>
 </div>
                 <div class="balloon-card-item">
     <div class="balloon-card-item-line">
@@ -726,140 +727,69 @@
         
             
         
-        <section><p>If you find my work brings value to your life and would like to support its development, you can sponsor me in the following ways.</p>
+        <section><p>欢迎来到我的博客！这里主要记录我的学习笔记和技术心得，目前包括 Vim 编辑器的使用技巧和进阶教程。</p>
+<p>博客采用 Hugo 搭建，使用简洁优雅的 monochrome 主题，希望能给你带来舒适的阅读体验。</p>
+</section>
+    
+</article>
+</div>
+</div>
+
+            
+                <div class="balloon-title-item">
+    <div class="balloon-title-item-line">
+        
+<div class="balloon-line-container">
+    
+    <div class="balloon-line" style="width: 2px"></div>
+    
+</div>
+
+    </div>
+    <h5 class="balloon-title-item-content">支持</h5>
+</div>
+                <div class="balloon-card-item">
+    <div class="balloon-card-item-line">
+        
+<div class="balloon-line-container">
+    
+    <div class="balloon-line" style="width: 2px"></div>
+    
+</div>
+
+        <div class="balloon-dot"></div>
+
+        
+<div class="balloon-line-container">
+    
+    <div class="balloon-line" style="width: 2px"></div>
+    
+</div>
+
+    </div>
+
+    <div class="balloon-card-item-content">
+
+
+
+
+<article >
+    
+    
+        
+        
+    
+
+    
+    
+        
+        
+            
+        
+        <section><p>如果你觉得我的内容对你有所帮助，并希望支持我的创作，可以通过以下方式赞助我。</p>
 <p style="width: 164px">
-<a href="https://www.buymeacoffee.com/ykzheng" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 45px !important;width: 164px !important; margin-left: 0px; margin-right: 0px;" ></a>
+<a href="https://www.buymeacoffee.com/" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 45px !important;width: 164px !important; margin-left: 0px; margin-right: 0px;" ></a>
 </p>
-</section>
-    
-</article>
-</div>
-</div>
-
-            
-                <div class="balloon-title-item">
-    <div class="balloon-title-item-line">
-        
-<div class="balloon-line-container">
-    
-    <div class="balloon-line" style="width: 2px"></div>
-    
-</div>
-
-    </div>
-    <h5 class="balloon-title-item-content">所有内容总结</h5>
-</div>
-                <div class="balloon-card-item">
-    <div class="balloon-card-item-line">
-        
-<div class="balloon-line-container">
-    
-    <div class="balloon-line" style="width: 2px"></div>
-    
-</div>
-
-        <div class="balloon-dot"></div>
-
-        
-<div class="balloon-line-container">
-    
-    <div class="balloon-line" style="width: 2px"></div>
-    
-</div>
-
-    </div>
-
-    <div class="balloon-card-item-content">
-
-
-
-
-<article >
-    
-    
-        
-        
-    
-
-    
-    
-        
-        
-            
-        
-        <section><ol>
-<li><strong>Clean UI with small resources.</strong> Monochrome has clean UI design with ~5KB gzipped bundled CSS.</li>
-<li><strong>Self-Contained.</strong> Monochrome doesn&rsquo;t require webpack, nodejs and other dependencies to setup or edit, just hugo.</li>
-<li><strong>Responsive layout.</strong> Adapt to different viewpoint, from desktop to mobile.</li>
-<li><strong>Support light/dark mode.</strong> Low-light UI.</li>
-<li><strong>Multiple layouts built-in.</strong> Monochrome now supports 6 different layouts. See <a href="https://kaiiiz.github.io/hugo-theme-monochrome/layouts/">Demo</a>.</li>
-<li><strong>Nested navbar and Multilingual mode.</strong> Make good use of hugo&rsquo;s well-designed structure.</li>
-<li><strong>Syntax Highlighting (with copy feature).</strong> Integrate both server-side solution (Chroma, hugo built-in) and client-side solution (Prism.js, for someone who need more languages supported).</li>
-<li><strong>Site Search with real-time matches highlight.</strong> Powered by uFuzzy.</li>
-<li><strong>SEO-friendly.</strong> Easily change your author, description, keywords, open graph, x (twitter) card meatdata.</li>
-<li><strong>Support mathematical notation.</strong> Powered by MathJax.</li>
-<li><strong>Useful shortcodes.</strong> See <a href="https://kaiiiz.github.io/hugo-theme-monochrome/shortcodes/">Document</a>.</li>
-</ol>
-</section>
-    
-</article>
-</div>
-</div>
-
-            
-                <div class="balloon-title-item">
-    <div class="balloon-title-item-line">
-        
-<div class="balloon-line-container">
-    
-    <div class="balloon-line" style="width: 2px"></div>
-    
-</div>
-
-    </div>
-    <h5 class="balloon-title-item-content">时间线</h5>
-</div>
-                <div class="balloon-card-item">
-    <div class="balloon-card-item-line">
-        
-<div class="balloon-line-container">
-    
-    <div class="balloon-line" style="width: 2px"></div>
-    
-</div>
-
-        <div class="balloon-dot"></div>
-
-        
-<div class="balloon-line-container">
-    
-    <div class="balloon-line" style="width: 2px"></div>
-    
-</div>
-
-    </div>
-
-    <div class="balloon-card-item-content">
-
-
-
-
-<article >
-    
-    
-        
-        
-    
-
-    
-    
-        
-        
-            
-        
-        <section><ul>
-<li>2026/02/20 - First Blogs</li>
-</ul>
 </section>
     
 </article>

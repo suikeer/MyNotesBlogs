@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>编辑 on 我的博客</title>
-    <link>https://example.com/tags/%E7%BC%96%E8%BE%91/</link>
+    <link>http://localhost:1313/tags/%E7%BC%96%E8%BE%91/</link>
     <description>Recent content in 编辑 on 我的博客</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language><managingEditor>虽可儿</managingEditor><webMaster>虽可儿</webMaster>
-    <lastBuildDate>Fri, 20 Feb 2026 20:20:00 +0800</lastBuildDate><atom:link href="https://example.com/tags/%E7%BC%96%E8%BE%91/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 20 Feb 2026 15:15:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/%E7%BC%96%E8%BE%91/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>文本对象操作 - Vim 精准编辑</title>
-      <link>https://example.com/class/vim/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1%E6%93%8D%E4%BD%9C/</link>
-      <pubDate>Fri, 20 Feb 2026 20:15:00 +0800</pubDate><author>虽可儿</author>
-      <guid>https://example.com/class/vim/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1%E6%93%8D%E4%BD%9C/</guid>
+      <title>文本对象操作</title>
+      <link>http://localhost:1313/class/vim/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1%E6%93%8D%E4%BD%9C/</link>
+      <pubDate>Fri, 20 Feb 2026 15:15:00 +0800</pubDate><author>虽可儿</author>
+      <guid>http://localhost:1313/class/vim/%E6%96%87%E6%9C%AC%E5%AF%B9%E8%B1%A1%E6%93%8D%E4%BD%9C/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;文本对象&#34; --&gt;
 
@@ -56,10 +56,10 @@
     </item>
     
     <item>
-      <title>移动和编辑 - Vim 核心操作技巧</title>
-      <link>https://example.com/class/vim/%E7%A7%BB%E5%8A%A8%E5%92%8C%E7%BC%96%E8%BE%91/</link>
-      <pubDate>Fri, 20 Feb 2026 20:20:00 +0800</pubDate><author>虽可儿</author>
-      <guid>https://example.com/class/vim/%E7%A7%BB%E5%8A%A8%E5%92%8C%E7%BC%96%E8%BE%91/</guid>
+      <title>移动和编辑</title>
+      <link>http://localhost:1313/class/vim/%E7%A7%BB%E5%8A%A8%E5%92%8C%E7%BC%96%E8%BE%91/</link>
+      <pubDate>Thu, 19 Feb 2026 20:20:00 +0800</pubDate><author>虽可儿</author>
+      <guid>http://localhost:1313/class/vim/%E7%A7%BB%E5%8A%A8%E5%92%8C%E7%BC%96%E8%BE%91/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;vim-模式&#34; --&gt;
 

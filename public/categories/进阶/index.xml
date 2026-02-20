@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>进阶 on 我的博客</title>
-    <link>https://example.com/categories/%E8%BF%9B%E9%98%B6/</link>
+    <link>http://localhost:1313/categories/%E8%BF%9B%E9%98%B6/</link>
     <description>Recent content in 进阶 on 我的博客</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language><managingEditor>虽可儿</managingEditor><webMaster>虽可儿</webMaster>
-    <lastBuildDate>Fri, 20 Feb 2026 20:10:00 +0800</lastBuildDate><atom:link href="https://example.com/categories/%E8%BF%9B%E9%98%B6/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 20 Feb 2026 20:05:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/categories/%E8%BF%9B%E9%98%B6/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>寄存器与宏 - Vim 的高级功能</title>
-      <link>https://example.com/class/vim/%E5%AF%84%E5%AD%98%E5%99%A8%E4%B8%8E%E5%AE%8F/</link>
-      <pubDate>Fri, 20 Feb 2026 20:10:00 +0800</pubDate><author>虽可儿</author>
-      <guid>https://example.com/class/vim/%E5%AF%84%E5%AD%98%E5%99%A8%E4%B8%8E%E5%AE%8F/</guid>
+      <title>寄存器与宏</title>
+      <link>http://localhost:1313/class/vim/%E5%AF%84%E5%AD%98%E5%99%A8%E4%B8%8E%E5%AE%8F/</link>
+      <pubDate>Fri, 20 Feb 2026 19:10:00 +0800</pubDate><author>虽可儿</author>
+      <guid>http://localhost:1313/class/vim/%E5%AF%84%E5%AD%98%E5%99%A8%E4%B8%8E%E5%AE%8F/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;寄存器&#34; --&gt;
 
@@ -58,10 +58,10 @@
     </item>
     
     <item>
-      <title>Vim 命令模式 - Ex 命令详解</title>
-      <link>https://example.com/class/vim/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F/</link>
+      <title>Vim 命令模式</title>
+      <link>http://localhost:1313/class/vim/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F/</link>
       <pubDate>Fri, 20 Feb 2026 20:05:00 +0800</pubDate><author>虽可儿</author>
-      <guid>https://example.com/class/vim/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F/</guid>
+      <guid>http://localhost:1313/class/vim/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;ex-命令格式&#34; --&gt;
 

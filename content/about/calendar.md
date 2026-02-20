@@ -1,5 +1,6 @@
 +++
-title = "博客统计"
+title = "统计"
+weight = 0
 +++
 
 ## {{< current-year >}} 年发布记录

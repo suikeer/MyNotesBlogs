@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Ex命令 on 我的博客</title>
-    <link>https://example.com/tags/ex%E5%91%BD%E4%BB%A4/</link>
+    <link>http://localhost:1313/tags/ex%E5%91%BD%E4%BB%A4/</link>
     <description>Recent content in Ex命令 on 我的博客</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language><managingEditor>虽可儿</managingEditor><webMaster>虽可儿</webMaster>
-    <lastBuildDate>Fri, 20 Feb 2026 20:05:00 +0800</lastBuildDate><atom:link href="https://example.com/tags/ex%E5%91%BD%E4%BB%A4/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 20 Feb 2026 20:05:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/ex%E5%91%BD%E4%BB%A4/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Vim 命令模式 - Ex 命令详解</title>
-      <link>https://example.com/class/vim/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F/</link>
+      <title>Vim 命令模式</title>
+      <link>http://localhost:1313/class/vim/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F/</link>
       <pubDate>Fri, 20 Feb 2026 20:05:00 +0800</pubDate><author>虽可儿</author>
-      <guid>https://example.com/class/vim/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F/</guid>
+      <guid>http://localhost:1313/class/vim/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F/</guid>
       <description>&lt;!-- end-chunk --&gt;
 &lt;!-- begin-chunk data-anchor=&#34;ex-命令格式&#34; --&gt;
 
