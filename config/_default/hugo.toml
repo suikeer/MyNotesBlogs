@@ -1,6 +1,6 @@
 baseURL = "https://example.com"
 languageCode = "zh-cn"
-title = "我的博客"
+title = "Suikeer"
 theme = "hugo-theme-monochrome"
 defaultContentLanguage = "zh-cn"
 enableEmoji = true
